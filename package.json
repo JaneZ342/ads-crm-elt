@@ -1,0 +1,27 @@
+{
+  "name": "ads-crm-elt",
+  "version": "1.0.0",
+  "description": "ELT pipeline for aggregating ad spend data and CRM tracking data into funnel metrics",
+  "main": "src/index.gs",
+  "type": "module",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint src/**/*.gs"
+  },
+  "keywords": [
+    "elt",
+    "crm",
+    "ads",
+    "google-ads",
+    "linkedin",
+    "reddit",
+    "hubspot",
+    "data-pipeline"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "jest": "^29.0.0"
+  }
+}
